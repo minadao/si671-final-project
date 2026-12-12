@@ -12,7 +12,7 @@ from common import extract_ordered_tokens, MAX_POSTS_PER_USER, MIN_TOKENS
 
 INSTANCES = {
     "comm_A": "https://fosstodon.org", # tech 
-    "comm_B": "https://universeodon.com", # science, 
+    "comm_B": "https://universeodon.com", # general interest
     "comm_C": "https://dice.camp", # tabletop RPGs
     "comm_D": "https://wandering.shop", # science fiction/
 }
