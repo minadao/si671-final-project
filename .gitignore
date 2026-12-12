@@ -1,0 +1,23 @@
+# raw posts: large and other people's content; rebuild with src/01_collect.py
+data/raw/
+# private (non-hashed) sequences; publish data/processed/sequences_public.json instead
+data/processed/sequences.json
+
+# python / notebook junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
+# course video (submit separately)
+*.mp4
