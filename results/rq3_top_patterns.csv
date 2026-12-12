@@ -1,0 +1,41 @@
+community,pattern,length,count,support,accounts,lift,distinctiveness,closed
+comm_A,#foss -> #opensource,2,31,0.0153,9,4.0,0.0153,True
+comm_A,🗺 -> 🟢,2,27,0.0134,6,4.0,0.0134,True
+comm_A,#linux -> #opensource,2,25,0.0124,16,4.0,0.0124,True
+comm_A,#opensource -> #foss,2,25,0.0124,10,4.0,0.0124,True
+comm_A,🗺 -> 🟢 -> 🟢,3,24,0.0119,6,4.0,0.0119,True
+comm_A,🟢 -> #whereabouts,2,24,0.0119,6,4.0,0.0119,True
+comm_A,🗺 -> 🟢 -> 🟢 -> #whereabouts,4,23,0.0114,6,4.0,0.0114,True
+comm_A,#30daymapchallenge -> #rstats,2,22,0.0109,4,4.0,0.0109,True
+comm_A,#foss -> #freesoftware,2,21,0.0104,4,4.0,0.0104,True
+comm_A,#foss -> #floss,2,20,0.0099,3,4.0,0.0099,True
+comm_B,🟩 -> 🟩 -> 🟩 -> 🟩,4,97,0.048,9,2.01,0.0262,True
+comm_B,⬜ -> ⬜,2,65,0.0322,6,2.92,0.0238,True
+comm_B,⬜ -> ⬜ -> ⬜,3,57,0.0282,6,2.92,0.0203,True
+comm_B,⬜ -> ⬜ -> ⬜ -> ⬜,4,54,0.0267,6,3.04,0.0193,True
+comm_B,🟩 -> ⬜,2,54,0.0267,6,2.57,0.0193,True
+comm_B,🟨 -> 🟩 -> 🟩 -> 🟩,4,64,0.0317,8,2.37,0.0173,True
+comm_B,🟩 -> ⬜ -> ⬜,3,46,0.0228,5,2.92,0.0168,True
+comm_B,🟩 -> ⬜ -> 🟩 -> 🟩,4,40,0.0198,4,3.14,0.0153,True
+comm_B,⬜ -> 🟩,2,48,0.0238,4,2.87,0.0153,True
+comm_B,🟨 -> 🟩 -> 🟩,3,65,0.0322,8,2.2,0.0153,True
+comm_C,#ttrpg -> #dnd,2,78,0.0386,28,4.0,0.0386,True
+comm_C,#ttrpg -> #rpg,2,54,0.0267,25,4.0,0.0267,True
+comm_C,#dnd -> #ttrpg,2,49,0.0243,28,3.92,0.0238,True
+comm_C,#dnd -> #dungeonsanddragons,2,41,0.0203,5,3.64,0.0183,True
+comm_C,#ttrpg -> #actualplay,2,28,0.0139,13,4.0,0.0139,True
+comm_C,#ttrpg -> #osr,2,27,0.0134,17,4.0,0.0134,True
+comm_C,#ttrpg -> #ttrpgs,2,26,0.0129,4,4.0,0.0129,True
+comm_C,#dnd -> #dnd5e,2,24,0.0119,10,4.0,0.0119,True
+comm_C,#rpg -> #ttrpg,2,24,0.0119,13,3.31,0.0104,True
+comm_C,#rogule -> 👣 -> 🟩 -> ⚔,4,32,0.0158,4,2.98,0.0104,True
+comm_D,#wss366 -> #microfiction,2,47,0.0233,3,4.0,0.0233,True
+comm_D,#books -> #fantasy,2,40,0.0198,9,3.64,0.0183,True
+comm_D,#books -> #horror,2,20,0.0099,5,4.0,0.0099,True
+comm_D,#bookstodon -> #books,2,19,0.0094,7,4.0,0.0094,True
+comm_D,💙 -> 📚,2,19,0.0094,5,4.0,0.0094,True
+comm_D,#fantasy -> #horror,2,15,0.0074,7,4.0,0.0074,True
+comm_D,📚 -> 💙,2,13,0.0064,5,4.0,0.0064,True
+comm_D,#books -> #bookstodon,2,19,0.0094,10,2.62,0.0064,True
+comm_D,#books -> #scifi,2,11,0.0054,7,4.0,0.0054,True
+comm_D,#sciencefiction -> #fantasy,2,11,0.0054,7,4.0,0.0054,True

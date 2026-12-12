@@ -1,0 +1,41 @@
+home_community,pattern,support_comm_A,support_comm_B,support_comm_C,support_comm_D
+comm_A,#foss -> #opensource,0.0153,0.0,0.0,0.0
+comm_A,🗺 -> 🟢,0.0134,0.0,0.0,0.0
+comm_A,#linux -> #opensource,0.0124,0.0,0.0,0.0
+comm_A,#opensource -> #foss,0.0124,0.0,0.0,0.0
+comm_A,🗺 -> 🟢 -> 🟢,0.0119,0.0,0.0,0.0
+comm_A,🟢 -> #whereabouts,0.0119,0.0,0.0,0.0
+comm_A,🗺 -> 🟢 -> 🟢 -> #whereabouts,0.0114,0.0,0.0,0.0
+comm_A,#30daymapchallenge -> #rstats,0.0109,0.0,0.0,0.0
+comm_A,#foss -> #freesoftware,0.0104,0.0,0.0,0.0
+comm_A,#foss -> #floss,0.0099,0.0,0.0,0.0
+comm_B,🟩 -> 🟩 -> 🟩 -> 🟩,0.0218,0.048,0.0163,0.0094
+comm_B,⬜ -> ⬜,0.0084,0.0322,0.003,0.0005
+comm_B,⬜ -> ⬜ -> ⬜,0.0079,0.0282,0.002,0.0005
+comm_B,⬜ -> ⬜ -> ⬜ -> ⬜,0.0074,0.0267,0.0005,0.0005
+comm_B,🟩 -> ⬜,0.0069,0.0267,0.0074,0.0005
+comm_B,🟨 -> 🟩 -> 🟩 -> 🟩,0.0144,0.0317,0.001,0.0064
+comm_B,🟩 -> ⬜ -> ⬜,0.0059,0.0228,0.0025,0.0
+comm_B,🟩 -> ⬜ -> 🟩 -> 🟩,0.0045,0.0198,0.0005,0.0005
+comm_B,⬜ -> 🟩,0.0084,0.0238,0.0005,0.0005
+comm_B,🟨 -> 🟩 -> 🟩,0.0168,0.0322,0.0015,0.0079
+comm_C,#ttrpg -> #dnd,0.0,0.0,0.0386,0.0
+comm_C,#ttrpg -> #rpg,0.0,0.0,0.0267,0.0
+comm_C,#dnd -> #ttrpg,0.0,0.0,0.0243,0.0005
+comm_C,#dnd -> #dungeonsanddragons,0.0,0.002,0.0203,0.0
+comm_C,#ttrpg -> #actualplay,0.0,0.0,0.0139,0.0
+comm_C,#ttrpg -> #osr,0.0,0.0,0.0134,0.0
+comm_C,#ttrpg -> #ttrpgs,0.0,0.0,0.0129,0.0
+comm_C,#dnd -> #dnd5e,0.0,0.0,0.0119,0.0
+comm_C,#rpg -> #ttrpg,0.0005,0.0015,0.0119,0.0005
+comm_C,#rogule -> 👣 -> 🟩 -> ⚔,0.0,0.0054,0.0158,0.0
+comm_D,#wss366 -> #microfiction,0.0,0.0,0.0,0.0233
+comm_D,#books -> #fantasy,0.0,0.0005,0.0015,0.0198
+comm_D,#books -> #horror,0.0,0.0,0.0,0.0099
+comm_D,#bookstodon -> #books,0.0,0.0,0.0,0.0094
+comm_D,💙 -> 📚,0.0,0.0,0.0,0.0094
+comm_D,#fantasy -> #horror,0.0,0.0,0.0,0.0074
+comm_D,📚 -> 💙,0.0,0.0,0.0,0.0064
+comm_D,#books -> #bookstodon,0.0,0.003,0.002,0.0094
+comm_D,#books -> #scifi,0.0,0.0,0.0,0.0054
+comm_D,#sciencefiction -> #fantasy,0.0,0.0,0.0,0.0054

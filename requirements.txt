@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+emoji
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+jupyter

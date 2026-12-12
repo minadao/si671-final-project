@@ -1,0 +1,37 @@
+Per-stage filter report (each stage counts posts removed at that step)
+                                    comm_A    comm_B    comm_C    comm_DRaw posts                            15000     44280     41720     60000- reposts                                0         0         0         0- non-English (skipped)                498      1084      1344       803- over per-user cap (>40/user)        3373     33672     27992     47829- fewer than 2 hashtags/emojis        6583      5166      7611      8732- duplicate sequences                  702      1058      1398       616= Posts we kept                       3844      3300      3375      2020
+=== Extra details ===
+
+[comm_A]
+  unique accounts: 1718, accounts over cap: 66 (3404 extra posts ignored)
+  top languages: en: 14502, es: 133, de: 90, fr: 75
+  English posts with >= 2 tokens BEFORE per-user cap: 6297
+
+[comm_B]
+  unique accounts: 609, accounts over cap: 146 (34423 extra posts ignored)
+  top languages: en: 43196, fr: 320, pt: 215, ja: 210
+  English posts with >= 2 tokens BEFORE per-user cap: 16504
+
+[comm_C]
+  unique accounts: 706, accounts over cap: 198 (28629 extra posts ignored)
+  top languages: en: 40376, fr: 406, de: 349, pt: 260
+  English posts with >= 2 tokens BEFORE per-user cap: 16247
+
+[comm_D]
+  unique accounts: 516, accounts over cap: 207 (48432 extra posts ignored)
+  top languages: en: 59197, nl: 339, fi: 270, de: 159
+  English posts with >= 2 tokens BEFORE per-user cap: 10747
+
+Minimum usable sequences across communities: 2020
+Saved 8080 balanced sequences (2020 per community) to data/processed\sequences.json.
+
+Share of sequences written by the 10 most active accounts:
+  comm_A: 9.4%
+  comm_B: 12.8%
+  comm_C: 11.5%
+  comm_D: 16.6%
+  [comm_C] ['#warcry', '#warcrytournament', '#warcryevent', '#warhammercommunity', '#warhammer', '#ageofsigmar', '#warhamfam', '#nerdlings']
+  [comm_A] ['#mwave', '#fm1', '#ubuntu', '#myna']
+  [comm_C] ['#paizo', '#starfinder2e', '#starfindersecondedition', '#absalomstation', '#starfinderabsalom', '#starstonereactor', '#littleakiton', '#bastion', '#eyeswidedetectives']
+  [comm_B] ['#zoomfunction', '#fielddepth', '#blackandwhitephotography', '#trees', '#10blackandwhitedays', '#bwphotography']
+  [comm_C] ['#octoberscaries', '#nonsense']

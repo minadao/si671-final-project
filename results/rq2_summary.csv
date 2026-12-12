@@ -1,0 +1,11 @@
+scheme,feature_set,macro_f1,ci_low,ci_high,avg_n_features
+grouped_by_account,tokens,0.5372,0.5182,0.5562,1158.2
+grouped_by_account,itemsets,0.2699,0.2203,0.3195,277.0
+grouped_by_account,sequences,0.2206,0.1946,0.2466,286.6
+grouped_by_account,tokens+itemsets,0.5369,0.5156,0.5582,1435.2
+grouped_by_account,tokens+sequences,0.5384,0.5167,0.56,1444.8
+stratified,tokens,0.7042,0.6956,0.7129,1168.6
+stratified,itemsets,0.3219,0.3025,0.3414,311.2
+stratified,sequences,0.2665,0.2512,0.2817,323.8
+stratified,tokens+itemsets,0.7064,0.6967,0.7161,1479.8
+stratified,tokens+sequences,0.702,0.6937,0.7102,1492.4
